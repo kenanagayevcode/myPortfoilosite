@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/nav.css">
+    <title>Portfoilo</title>
+</head>
+<body>
+    <!--Navbar-->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top" role="navigation" aria-label="Main navigation">
+            <div class="container-fluid">
+            <!-- Brand on the left -->
+            <a class="navbar-brand d-flex align-items-center me-3" href="#" aria-label="Ana səhifə">
+                            <span class="rounded-circle bg-primary text-white d-inline-flex align-items-center justify-content-center me-2" style="width:40px;height:40px;font-weight:700">KA</span>
+                            <span class="fw-bold">Portfolio</span>
+            </a>
+
+            <!-- Toggler -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Menyu aç">
+                            <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Collapsible: center menu + right utilities -->
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                            <!-- Centered main menu -->
+                <ul class="navbar-nav mx-auto text-center">
+                        <li class="nav-item"><a class="nav-link" href="#" aria-current="page">Əsas</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#projects">Layihələr</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#about">Haqqımda</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#news">Xəbərlər</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contact">Əlaqə</a></li>
+                </ul>
+
+            <!-- Right-side utilities: language, login, contact -->
+            <div class="d-flex align-items-center gap-2 ms-auto">
+                 <!-- Language selector -->
+                     <div class="btn-group">
+                    <button id="langBtn" class="btn btn-outline-secondary btn-sm dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false" aria-haspopup="true" aria-label="Dil seçimi">
+                                                    AZ
+                    </button>
+                        <ul id="langDropdownMenu" class="dropdown-menu dropdown-menu-end" role="menu" aria-label="Dillər">
+                            <li><button class="dropdown-item d-flex align-items-center" data-lang="az" type="button" aria-pressed="false"><span class="me-2">🇦🇿</span>Azərbaycan</button></li>
+                            <li><button class="dropdown-item d-flex align-items-center" data-lang="en" type="button" aria-pressed="false"><span class="me-2">🇬🇧</span>English</button></li>
+                            <li><button class="dropdown-item d-flex align-items-center" data-lang="ru" type="button" aria-pressed="false"><span class="me-2">🇷🇺</span>Русский</button></li>
+                        </ul>
+                    </div>
+
+            <!-- Login link -->
+                     <a class="btn btn-outline-secondary btn-sm" href="#" role="button" aria-label="Giriş">Giriş</a>
+
+            <!-- Contact quick access (opens existing modal) -->
+                    <button class="btn btn-primary btn-sm rounded-pill" type="button" data-bs-toggle="modal" data-bs-target="#contactModal" aria-label="Bizə yaz">Bizə yaz</button>
+           </div>
+        </div>
+            </div>
+    </nav>
+<!--Navbar End-->
+<!--Slider-->
+<div class="container-fluid px-0">
+    <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+
+        <div class="carousel-inner" style="max-height:60vh; overflow:hidden;">
+            <div class="carousel-item active">
+                <img src="https://images.unsplash.com/photo-1503264116251-35a269479413?auto=format&fit=crop&w=1600&q=80" class="d-block w-100" alt="Modern workspace" style="height:60vh; object-fit:cover;">
+                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-25 rounded-3 p-3">
+                    <h5 class="fw-bold">Modern Workspace</h5>
+                    <p class="mb-0">Clean, professional visuals for your portfolio.</p>
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1600&q=80" class="d-block w-100" alt="Coding closeup" style="height:60vh; object-fit:cover;">
+                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-25 rounded-3 p-3">
+                    <h5 class="fw-bold">Code & Creativity</h5>
+                    <p class="mb-0">High-quality imagery that matches your developer brand.</p>
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=1600&q=80" class="d-block w-100" alt="Design & devices" style="height:60vh; object-fit:cover;">
+                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-25 rounded-3 p-3">
+                    <h5 class="fw-bold">Design & Devices</h5>
+                    <p class="mb-0">Responsive, polished look across screens.</p>
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=1600&q=80" class="d-block w-100" alt="Design & devices" style="height:60vh; object-fit:cover;">
+                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-25 rounded-3 p-3">
+                    <h5 class="fw-bold">Design & Devices</h5>
+                    <p class="mb-0">Responsive, polished look across screens.</p>
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=1600&q=80" class="d-block w-100" alt="Design & devices" style="height:60vh; object-fit:cover;">
+                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-25 rounded-3 p-3">
+                    <h5 class="fw-bold">Design & Devices</h5>
+                    <p class="mb-0">Responsive, polished look across screens.</p>
+                </div>
+            </div>
+
+            
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+</div>
+<!--Slider End-->
+
+<br>
+
+<!-- Typed yazı effekti -->
+<div class="typewrap text-center mt-4">
+  <span id="typed">yüklənir...</span>
+</div>
+
+
+
+
+<br>
+<!--Card - treee-->
+<div data-aos="zoom-in" class="container my-5">
+    <div class="row justify-content-center g-4">
+        <div class="col-12 col-sm-10 col-md-6 col-lg-4 d-flex">
+            <div class="card shadow-sm border-0 w-100 h-100">
+                <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=80" class="card-img-top" alt="Project 1" style="height:220px; object-fit:cover;">
+                <div class="card-body text-center">
+                    <h5 class="card-title fw-bold mb-2">Project One</h5>
+                    <p class="card-text text-muted small">Clean, modern UI with responsive layout and accessible design.</p>
+                    <a href="#" class="btn btn-primary btn-sm rounded-pill">View</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-sm-10 col-md-6 col-lg-4 d-flex">
+            <div class="card shadow-sm border-0 w-100 h-100">
+                <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=1200&q=80" class="card-img-top" alt="Project 2" style="height:220px; object-fit:cover;">
+                <div class="card-body text-center">
+                    <h5 class="card-title fw-bold mb-2">Project Two</h5>
+                    <p class="card-text text-muted small">Responsive components, smooth interactions and polished visuals.</p>
+                    <a href="#" class="btn btn-outline-primary btn-sm rounded-pill">Details</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-sm-10 col-md-6 col-lg-4 d-flex">
+            <div class="card shadow-sm border-0 w-100 h-100">
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80" class="card-img-top" alt="Project 3" style="height:220px; object-fit:cover;">
+                <div class="card-body text-center">
+                    <h5 class="card-title fw-bold mb-2">Project Three</h5>
+                    <p class="card-text text-muted small">Optimized for performance and clarity across devices.</p>
+                    <a href="#" class="btn btn-primary btn-sm rounded-pill">Explore</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!--Card - treee End-->
+<br><br><br>
+<!--My about-->
+<div data-aos="fade-right" class="container my-5">
+    <div class="row align-items-center g-4">
+        <div class="col-12 col-md-6">
+            <div class="p-4 bg-white shadow-sm rounded-3 h-100">
+                <h2 class="fw-bold mb-3">Haqqımda</h2>
+                <p class="text-muted mb-3">
+                    <span class="fs-5">Mən modern, responsiv və istifadəçi yönümlü veb həllər yaradan front-end developeram. Dizayn və performansı birləşdirərək aydın və peşəkar portfel təqdim etməyə çalışıram.</span>
+                </p>
+
+                <ul class="list-unstyled small text-muted mb-3">
+                    <li class="mb-2"><strong class="text-dark">Bacarıqlar:</strong> HTML, CSS, JavaScript, Bootstrap, React</li>
+                    <li class="mb-2"><strong class="text-dark">Diqqət etdiyimlər:</strong> Performans, Accessibility, Mobil uyğunluq</li>
+                    <li><strong class="text-dark">Təcrübə:</strong> 3+ il professional layihələr</li>
+                </ul>
+
+                <div class="d-flex flex-wrap gap-2">
+                    <a href="#" class="btn btn-primary btn-sm rounded-pill">Daha çox</a>
+                    <a href="#" class="btn btn-outline-primary btn-sm rounded-pill">Əlaqə</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6">
+            <div class="shadow-sm rounded-3 overflow-hidden">
+                <div class="ratio ratio-4x3">
+                    <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=1600&q=80" alt="Random portrait of a man" style="object-fit:cover; width:100%; height:100%;">
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!--My about End-->
+
+<!--Works-->
+
+<section data-aos="fade-up" id="projects" class="container my-5" aria-labelledby="projectsHeading">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <div>
+            <h2 id="projectsHeading" class="fw-bold mb-0">Görülmüş İşlər</h2>
+            <p class="text-muted small mb-0">Seçilmiş layihələr — modern, responsiv və performans yönümlü.</p>
+        </div>
+        <a href="#" class="btn btn-outline-primary btn-sm rounded-pill">Hamısını gör</a>
+    </div>
+
+    <div class="row g-4">
+        <div class="col-12 col-md-6 col-lg-4 d-flex">
+            <article class="card shadow-sm border-0 w-100 h-100" role="article" style="transition:transform .22s ease;" onmouseover="this.style.transform='translateY(-6px)';" onmouseout="this.style.transform='translateY(0)';" aria-label="Veb mağaza layihəsi">
+                <div class="position-relative overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?auto=format&fit=crop&w=1200&q=80" class="card-img-top" alt="Veb mağaza" style="height:200px; object-fit:cover;">
+                    <span class="badge bg-primary position-absolute m-3">Front-end</span>
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title fw-bold mb-1">Veb Shop UI</h5>
+                    <p class="card-text text-muted small mb-3">Minimal checkout axını və optimallaşdırılmış kateqoriya səhifəsi.</p>
+                    <div class="d-flex justify-content-between align-items-center">
+                        <small class="text-muted">React · Bootstrap</small>
+                        <a href="#" class="btn btn-sm btn-primary rounded-pill">Detallar</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 d-flex">
+            <article class="card shadow-sm border-0 w-100 h-100" style="transition:transform .22s ease;" onmouseover="this.style.transform='translateY(-6px)';" onmouseout="this.style.transform='translateY(0)';" aria-label="Analitika dashboard">
+                <div class="position-relative overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1556157382-97eda2d62296?auto=format&fit=crop&w=1200&q=80" class="card-img-top" alt="Dashboard" style="height:200px; object-fit:cover;">
+                    <span class="badge bg-success position-absolute m-3">Dashboard</span>
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title fw-bold mb-1">Analytics Dashboard</h5>
+                    <p class="card-text text-muted small mb-3">Vizualizasiyalar və performans göstəricilərinin interaktiv lövhəsi.</p>
+                    <div class="d-flex justify-content-between align-items-center">
+                        <small class="text-muted">D3 · Chart lib</small>
+                        <a href="#" class="btn btn-sm btn-outline-primary rounded-pill">Detallar</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 d-flex">
+            <article class="card shadow-sm border-0 w-100 h-100" style="transition:transform .22s ease;" onmouseover="this.style.transform='translateY(-6px)';" onmouseout="this.style.transform='translateY(0)';" aria-label="Landing səhifə">
+                <div class="position-relative overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1509223197845-458d87318791?auto=format&fit=crop&w=1200&q=80" class="card-img-top" alt="Landing page" style="height:200px; object-fit:cover;">
+                    <span class="badge bg-warning text-dark position-absolute m-3">Landing</span>
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title fw-bold mb-1">Conversion Landing</h5>
+                    <p class="card-text text-muted small mb-3">A/B test edilmiş hero və çağırış düymələri ilə.</p>
+                    <div class="d-flex justify-content-between align-items-center">
+                        <small class="text-muted">UX · CRO</small>
+                        <a href="#" class="btn btn-sm btn-primary rounded-pill">Detallar</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 d-flex">
+            <article class="card shadow-sm border-0 w-100 h-100" style="transition:transform .22s ease;" onmouseover="this.style.transform='translateY(-6px)';" onmouseout="this.style.transform='translateY(0)';" aria-label="Portfel yenilənməsi">
+                <div class="position-relative overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80" class="card-img-top" alt="Portfolio redesign" style="height:200px; object-fit:cover;">
+                    <span class="badge bg-primary position-absolute m-3">Redesign</span>
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title fw-bold mb-1">Portfolio Redesign</h5>
+                    <p class="card-text text-muted small mb-3">Brendə uyğun tipografiya və yeni komponent sistemi.</p>
+                    <div class="d-flex justify-content-between align-items-center">
+                        <small class="text-muted">Design System</small>
+                        <a href="#" class="btn btn-sm btn-outline-primary rounded-pill">Detallar</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 d-flex">
+            <article class="card shadow-sm border-0 w-100 h-100" style="transition:transform .22s ease;" onmouseover="this.style.transform='translateY(-6px)';" onmouseout="this.style.transform='translateY(0)';" aria-label="Mobil tətbiq UI">
+                <div class="position-relative overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=1200&q=80" class="card-img-top" alt="Mobile app UI" style="height:200px; object-fit:cover;">
+                    <span class="badge bg-info text-dark position-absolute m-3">Mobile</span>
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title fw-bold mb-1">Mobile App UI</h5>
+                    <p class="card-text text-muted small mb-3">Əlçatan və sürətli interaktiv UI komponentləri.</p>
+                    <div class="d-flex justify-content-between align-items-center">
+                        <small class="text-muted">Flutter · Figma</small>
+                        <a href="#" class="btn btn-sm btn-primary rounded-pill">Detallar</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 d-flex">
+        <article class="card shadow-sm border-0 w-100 h-100" role="article" style="transition:transform .22s ease;" onmouseover="this.style.transform='translateY(-6px)';" onmouseout="this.style.transform='translateY(0)';" aria-label="Kotlin admin panel">
+            <div class="position-relative overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80" class="card-img-top" alt="Admin dashboard overview" style="height:200px; object-fit:cover;">
+                <span class="badge bg-warning text-dark position-absolute m-3">Kotlin</span>
+            </div>
+            <div class="card-body">
+                <h5 class="card-title fw-bold mb-1">Admin Panel — Kotlin</h5>
+                <p class="card-text text-muted small mb-3">Responsive admin panel with user & content management, role-based access and REST APIs implemented in Kotlin (Ktor / Spring). JWT auth, metrics and audit logs.</p>
+                <div class="d-flex justify-content-between align-items-center">
+                    <small class="text-muted">Kotlin · Ktor · PostgreSQL</small>
+                    <a href="#" class="btn btn-sm btn-primary rounded-pill">Detallar</a>
+                </div>
+            </div>
+        </article>
+        </div>
+    </div>
+</section>
+<!--Works End-->
+
+<!-- Logo ticker (insert here) -->
+ <br><br>
+<div class="container my-5">
+    <h2 class="fw-bold mb-3">Tərəfdaşlarımız</h2>
+    <div class="logo-ticker" aria-hidden="false" title="Şirkət loqoları">
+        <div class="ticker-track">
+            <!-- sequence 1 -->
+            <div class="ticker-sequence" aria-hidden="true">
+                <div class="logo-item">
+                    <img class="logo-img" src="https://logo.clearbit.com/coca-cola.com?size=80" alt="Coca-Cola logo" loading="lazy">
+                    <div class="logo-label">Coca‑Cola</div>
+                </div>
+                <div class="logo-item">
+                    <img class="logo-img" src="https://logo.clearbit.com/pepsi.com?size=80" alt="Pepsi logo" loading="lazy">
+                    <div class="logo-label">Pepsi</div>
+                </div>
+                <div class="logo-item">
+                    <img class="logo-img" src="https://logo.clearbit.com/apple.com?size=80" alt="Apple logo" loading="lazy">
+                    <div class="logo-label">Apple</div>
+                </div>
+                <div class="logo-item">
+                    <img class="logo-img" src="https://logo.clearbit.com/amazon.com?size=80" alt="Amazon logo" loading="lazy">
+                    <div class="logo-label">Amazon</div>
+                </div>
+                <div class="logo-item">
+                    <img class="logo-img" src="https://logo.clearbit.com/microsoft.com?size=80" alt="Microsoft logo" loading="lazy">
+                    <div class="logo-label">Microsoft</div>
+                </div>
+                <div class="logo-item">
+                    <img class="logo-img" src="https://logo.clearbit.com/google.com?size=80" alt="Google logo" loading="lazy">
+                    <div class="logo-label">Google</div>
+                </div>
+                <div class="logo-item">
+                    <img class="logo-img" src="https://logo.clearbit.com/meta.com?size=80" alt="Meta logo" loading="lazy">
+                    <div class="logo-label">Meta</div>
+                </div>
+                <div class="logo-item">
+                    <img class="logo-img" src="https://logo.clearbit.com/netflix.com?size=80" alt="Netflix logo" loading="lazy">
+                    <div class="logo-label">Netflix</div>
+                </div>
+                <div class="logo-item">
+                    <img class="logo-img" src="https://logo.clearbit.com/github.com?size=80" alt="GitHub logo" loading="lazy">
+                    <div class="logo-label">GitHub</div>
+                </div>
+                <div class="logo-item">
+                    <img class="logo-img" src="https://logo.clearbit.com/youtube.com?size=80" alt="YouTube logo" loading="lazy">
+                    <div class="logo-label">YouTube</div>
+                </div>
+                <div class="logo-item">
+                    <img class="logo-img" src="https://logo.clearbit.com/starbucks.com?size=80" alt="Starbucks logo" loading="lazy">
+                    <div class="logo-label">Starbucks</div>
+                </div>
+                <div class="logo-item">
+                    <img class="logo-img" src="https://logo.clearbit.com/nike.com?size=80" alt="Nike logo" loading="lazy">
+                    <div class="logo-label">Nike</div>
+                </div>
+                <div class="logo-item">
+                    <img class="logo-img" src="https://logo.clearbit.com/adidas.com?size=80" alt="Adidas logo" loading="lazy">
+                    <div class="logo-label">Adidas</div>
+                </div>
+                <div class="logo-item">
+                    <img class="logo-img" src="https://logo.clearbit.com/tesla.com?size=80" alt="Tesla logo" loading="lazy">
+                    <div class="logo-label">Tesla</div>
+                </div>
+                <div class="logo-item">
+                    <img class="logo-img" src="https://logo.clearbit.com/samsung.com?size=80" alt="Samsung logo" loading="lazy">
+                    <div class="logo-label">Samsung</div>
+                </div>
+                <div class="logo-item">
+                    <img class="logo-img" src="https://logo.clearbit.com/ibm.com?size=80" alt="IBM logo" loading="lazy">
+                    <div class="logo-label">IBM</div>
+                </div>
+                <div class="logo-item">
+                    <img class="logo-img" src="https://logo.clearbit.com/oracle.com?size=80" alt="Oracle logo" loading="lazy">
+                    <div class="logo-label">Oracle</div>
+                </div>
+                <div class="logo-item">
+                    <img class="logo-img" src="https://logo.clearbit.com/cisco.com?size=80" alt="Cisco logo" loading="lazy">
+                    <div class="logo-label">Cisco</div>
+                </div>
+                <div class="logo-item">
+                    <img class="logo-img" src="https://logo.clearbit.com/toyota.com?size=80" alt="Toyota logo" loading="lazy">
+                    <div class="logo-label">Toyota</div>
+                </div>
+                <div class="logo-item">
+                    <img class="logo-img" src="https://logo.clearbit.com/mercedes-benz.com?size=80" alt="Mercedes logo" loading="lazy">
+                    <div class="logo-label">Mercedes</div>
+                </div>
+            </div>
+
+            <!-- sequence 2 (duplicate for seamless loop) -->
+            <div class="ticker-sequence" aria-hidden="true">
+                <div class="logo-item">
+                    <img class="logo-img" src="https://logo.clearbit.com/coca-cola.com?size=80" alt="Coca-Cola logo" loading="lazy">
+                    <div class="logo-label">Coca‑Cola</div>
+                </div>
+                <div class="logo-item">
+                    <img class="logo-img" src="https://logo.clearbit.com/pepsi.com?size=80" alt="Pepsi logo" loading="lazy">
+                    <div class="logo-label">Pepsi</div>
+                </div>
+                <div class="logo-item">
+                    <img class="logo-img" src="https://logo.clearbit.com/apple.com?size=80" alt="Apple logo" loading="lazy">
+                    <div class="logo-label">Apple</div>
+                </div>
+                <div class="logo-item">
+                    <img class="logo-img" src="https://logo.clearbit.com/amazon.com?size=80" alt="Amazon logo" loading="lazy">
+                    <div class="logo-label">Amazon</div>
+                </div>
+                <div class="logo-item">
+                    <img class="logo-img" src="https://logo.clearbit.com/microsoft.com?size=80" alt="Microsoft logo" loading="lazy">
+                    <div class="logo-label">Microsoft</div>
+                </div>
+                <div class="logo-item">
+                    <img class="logo-img" src="https://logo.clearbit.com/google.com?size=80" alt="Google logo" loading="lazy">
+                    <div class="logo-label">Google</div>
+                </div>
+                <div class="logo-item">
+                    <img class="logo-img" src="https://logo.clearbit.com/meta.com?size=80" alt="Meta logo" loading="lazy">
+                    <div class="logo-label">Meta</div>
+                </div>
+                <div class="logo-item">
+                    <img class="logo-img" src="https://logo.clearbit.com/netflix.com?size=80" alt="Netflix logo" loading="lazy">
+                    <div class="logo-label">Netflix</div>
+                </div>
+                <div class="logo-item">
+                    <img class="logo-img" src="https://logo.clearbit.com/github.com?size=80" alt="GitHub logo" loading="lazy">
+                    <div class="logo-label">GitHub</div>
+                </div>
+                <div class="logo-item">
+                    <img class="logo-img" src="https://logo.clearbit.com/youtube.com?size=80" alt="YouTube logo" loading="lazy">
+                    <div class="logo-label">YouTube</div>
+                </div>
+                <div class="logo-item">
+                    <img class="logo-img" src="https://logo.clearbit.com/starbucks.com?size=80" alt="Starbucks logo" loading="lazy">
+                    <div class="logo-label">Starbucks</div>
+                </div>
+                <div class="logo-item">
+                    <img class="logo-img" src="https://logo.clearbit.com/nike.com?size=80" alt="Nike logo" loading="lazy">
+                    <div class="logo-label">Nike</div>
+                </div>
+                <div class="logo-item">
+                    <img class="logo-img" src="https://logo.clearbit.com/adidas.com?size=80" alt="Adidas logo" loading="lazy">
+                    <div class="logo-label">Adidas</div>
+                </div>
+                <div class="logo-item">
+                    <img class="logo-img" src="https://logo.clearbit.com/tesla.com?size=80" alt="Tesla logo" loading="lazy">
+                    <div class="logo-label">Tesla</div>
+                </div>
+                <div class="logo-item">
+                    <img class="logo-img" src="https://logo.clearbit.com/samsung.com?size=80" alt="Samsung logo" loading="lazy">
+                    <div class="logo-label">Samsung</div>
+                </div>
+                <div class="logo-item">
+                    <img class="logo-img" src="https://logo.clearbit.com/ibm.com?size=80" alt="IBM logo" loading="lazy">
+                    <div class="logo-label">IBM</div>
+                </div>
+                <div class="logo-item">
+                    <img class="logo-img" src="https://logo.clearbit.com/oracle.com?size=80" alt="Oracle logo" loading="lazy">
+                    <div class="logo-label">Oracle</div>
+                </div>
+                <div class="logo-item">
+                    <img class="logo-img" src="https://logo.clearbit.com/cisco.com?size=80" alt="Cisco logo" loading="lazy">
+                    <div class="logo-label">Cisco</div>
+                </div>
+                <div class="logo-item">
+                    <img class="logo-img" src="https://logo.clearbit.com/toyota.com?size=80" alt="Toyota logo" loading="lazy">
+                    <div class="logo-label">Toyota</div>
+                </div>
+                <div class="logo-item">
+                    <img class="logo-img" src="https://logo.clearbit.com/mercedes-benz.com?size=80" alt="Mercedes logo" loading="lazy">
+                    <div class="logo-label">Mercedes</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<br><br><br>
+<!-- News Section -->
+<section data-aos="fade-up" id="news" class="container my-5" aria-labelledby="newsHeading">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <div>
+            <h2 id="newsHeading" class="fw-bold mb-0">Xəbərlər</h2>
+            <p class="text-muted small mb-0">Ən yeni məqalələr, yeniliklər və layihə xəbərləri</p>
+        </div>
+
+        <div class="d-flex gap-2 align-items-center">
+            <div class="input-group input-group-sm">
+                <input id="newsSearch" class="form-control form-control-sm rounded-pill" type="search" placeholder="Axtar..." aria-label="Xəbərlər axtar">
+                <button id="newsClear" class="btn btn-outline-secondary btn-sm rounded-pill" type="button" aria-label="Təmizlə">×</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="mb-3">
+        <div class="btn-group btn-group-sm" role="tablist" aria-label="Kateqoriyalar">
+            <button class="btn btn-outline-primary active" data-filter="all" type="button">Hamısı</button>
+            <button class="btn btn-outline-primary" data-filter="tech" type="button">Texnologiya</button>
+            <button class="btn btn-outline-primary" data-filter="design" type="button">Dizayn</button>
+            <button class="btn btn-outline-primary" data-filter="career" type="button">Karyera</button>
+        </div>
+    </div>
+
+    <div class="row g-4">
+        <div class="col-12 col-lg-7">
+            <article class="card h-100 border-0 shadow-sm" data-category="featured tech" data-title="Yeni Front-end Alətlər" data-img="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80" data-content="Yeni front-end alətləri iş axınınızı sürətləndirir. Bu yazıda ən faydalı kitabxana və praktikaları nəzərdən keçirəcəyik.">
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1600&q=80" class="card-img-top" alt="Front-end alətlər" style="height:320px; object-fit:cover;">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between align-items-start mb-2">
+                        <div>
+                            <span class="badge bg-primary">Texnologiya</span>
+                            <small class="text-muted ms-2">12 Oktyabr 2025</small>
+                        </div>
+                        <small class="text-muted">Oxunma: 1.2k</small>
+                    </div>
+                    <h3 class="h5 fw-bold">Yeni Front-end Alətlər</h3>
+                    <p class="text-muted mb-3">Performansı və inkişaf sürətini artıran alət və praktikalar haqqında qısa icmal.</p>
+                    <div class="d-flex gap-2">
+                        <button class="btn btn-primary btn-sm rounded-pill me-2" data-bs-toggle="modal" data-bs-target="#newsModal">Davamını oxu</button>
+                        <a href="#" class="btn btn-outline-secondary btn-sm rounded-pill">Paylaş</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+
+        <div class="col-12 col-lg-5">
+            <div class="row g-3" id="newsGrid">
+                <article class="col-12 news-card d-flex border-0 shadow-sm rounded-3 overflow-hidden p-0" data-category="design" data-title="Minimal Dizayn Trendləri" data-img="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=1200&q=80" data-content="Minimalizm istifadəçi diqqətini artırır. Hazırkı trendləri öyrənin.">
+                    <img src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=800&q=80" alt="Minimal dizayn" style="width:110px; height:100%; object-fit:cover;">
+                    <div class="p-3 flex-grow-1">
+                        <div class="d-flex justify-content-between mb-1">
+                            <span class="badge bg-secondary">Dizayn</span>
+                            <small class="text-muted">8 Oktyabr</small>
+                        </div>
+                        <h4 class="h6 mb-1 fw-bold">Minimal Dizayn Trendləri</h4>
+                        <p class="text-muted small mb-2">Müştəri diqqətini cəlb edən sadə və aydın interfeyslər.</p>
+                        <button class="btn btn-outline-primary btn-sm rounded-pill" data-bs-toggle="modal" data-bs-target="#newsModal">Oxu</button>
+                    </div>
+                </article>
+
+                <article class="col-12 news-card d-flex border-0 shadow-sm rounded-3 overflow-hidden p-0" data-category="career" data-title="Remote İşdə Uğur" data-img="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=1200&q=80" data-content="Uğurlu remote komanda qurmaq üçün faydalı məsləhətlər.">
+                    <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=800&q=80" alt="Remote iş" style="width:110px; height:100%; object-fit:cover;">
+                    <div class="p-3 flex-grow-1">
+                        <div class="d-flex justify-content-between mb-1">
+                            <span class="badge bg-secondary">Karyera</span>
+                            <small class="text-muted">2 Oktyabr</small>
+                        </div>
+                        <h4 class="h6 mb-1 fw-bold">Remote İşdə Uğur</h4>
+                        <p class="text-muted small mb-2">Komanda kommunikasiya və ritmini necə qorumaq olar.</p>
+                        <button class="btn btn-outline-primary btn-sm rounded-pill" data-bs-toggle="modal" data-bs-target="#newsModal">Oxu</button>
+                    </div>
+                </article>
+
+                <article class="col-12 news-card d-flex border-0 shadow-sm rounded-3 overflow-hidden p-0 d-none" data-category="tech" data-title="JavaScript Yenilikləri" data-img="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=1200&q=80" data-content="JS ekosistemindəki son yeniliklər və praktiki istifadə halları.">
+                    <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=800&q=80" alt="JavaScript" style="width:110px; height:100%; object-fit:cover;">
+                    <div class="p-3 flex-grow-1">
+                        <div class="d-flex justify-content-between mb-1">
+                            <span class="badge bg-secondary">Texnologiya</span>
+                            <small class="text-muted">28 Sentyabr</small>
+                        </div>
+                        <h4 class="h6 mb-1 fw-bold">JavaScript Yenilikləri</h4>
+                        <p class="text-muted small mb-2">Sintaksis və performans üçün yeni tövsiyələr.</p>
+                        <button class="btn btn-outline-primary btn-sm rounded-pill" data-bs-toggle="modal" data-bs-target="#newsModal">Oxu</button>
+                    </div>
+                </article>
+             
+            </div>
+
+            <div class="text-center mt-3">
+                <button id="loadMoreNews" class="btn btn-outline-primary btn-sm rounded-pill">Daha çox</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal (reused for all news previews) -->
+    <div class="modal fade" id="newsModal" tabindex="-1" aria-labelledby="newsModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header border-0">
+                    <h5 id="newsModalLabel" class="modal-title fw-bold"></h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Bağla"></button>
+                </div>
+                <div class="modal-body">
+                    <img id="newsModalImg" src="" alt="" class="img-fluid rounded mb-3" style="width:100%; height:auto; object-fit:cover;">
+                    <p id="newsModalContent" class="text-muted"></p>
+                </div>
+                <div class="modal-footer border-0">
+                    <button type="button" class="btn btn-outline-secondary btn-sm rounded-pill" data-bs-dismiss="modal">Bağla</button>
+                    <a href="#" class="btn btn-primary btn-sm rounded-pill">Tam məqaləyə keçid</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+   
+</section>
+<!--news section end-->  
+<br><br><br>
+
+<!--logolar-->
+<!-- Footer -->
+<footer data-aos="fade-up" class="bg-dark text-light pt-5">
+    <div class="container">
+        <div class="row gy-4">
+            <div class="col-12 col-md-4">
+                <a class="d-inline-flex align-items-center mb-3 text-decoration-none text-light" href="#" aria-label="Portfolio Home">
+                    <span class="bg-primary text-white rounded-circle d-inline-flex align-items-center justify-content-center me-2" style="width:44px;height:44px;font-weight:700;">MK</span>
+                    <span class="h5 mb-0 fw-bold">Portfolio</span>
+                </a>
+                <p class="text-muted small mb-3">
+                    Modern və responsiv veb həllər. Dizayn, performans və istifadə təcrübəsinə önəm verirəm.
+                </p>
+
+                <div class="d-flex gap-2" role="list">
+                    <a class="btn btn-outline-light btn-sm rounded-circle p-2" href="#" aria-label="Twitter">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 5.8c-.6.3-1.2.4-1.9.5.7-.4 1.3-1 1.6-1.8-.6.4-1.3.7-2 .9C18.6 4.6 17.8 4 16.9 4c-1.4 0-2.5 1.2-2.5 2.6 0 .2 0 .4.1.6-2.1-.1-4-1.1-5.3-2.7-.2.4-.3.8-.3 1.3 0 .9.4 1.7 1.1 2.2-.5 0-1-.2-1.4-.4v.1c0 1.3.9 2.4 2.1 2.6-.4.1-.8.1-1.2.1-.3 0-.6 0-.9-.1.6 1.8 2.3 3.1 4.3 3.2-1.6 1.2-3.6 1.9-5.7 1.9-.4 0-.8 0-1.2-.1 2 1.3 4.4 2 6.9 2 8.3 0 12.8-7 12.8-13.1v-.6c.9-.6 1.6-1.4 2.2-2.3-.8.4-1.8.7-2.7.8z"/></svg>
+                    </a>
+                    <a class="btn btn-outline-light btn-sm rounded-circle p-2" href="#" aria-label="LinkedIn">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.88 6 2.5 6S0 4.88 0 3.5 1.1 1 2.5 1 4.98 2.12 4.98 3.5zM.5 8h4V24h-4V8zm7.5 0h3.8v2.1h.1c.5-.9 1.8-1.9 3.8-1.9 4.1 0 4.9 2.7 4.9 6.3V24h-4V15.7c0-2.0 0-4.6-2.9-4.6-2.9 0-3.3 2.2-3.3 4.4V24h-4V8z"/></svg>
+                    </a>
+                    <a class="btn btn-outline-light btn-sm rounded-circle p-2" href="#" aria-label="GitHub">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.73.5.86 5.36.86 11.63c0 4.77 3.09 8.82 7.38 10.25.54.1.74-.23.74-.52 0-.26-.01-1-.01-1.96-3 .65-3.64-1.45-3.64-1.45-.49-1.24-1.2-1.57-1.2-1.57-.98-.67.07-.65.07-.65 1.08.08 1.65 1.11 1.65 1.11.96 1.64 2.52 1.17 3.13.9.1-.7.38-1.17.69-1.44-2.4-.27-4.93-1.2-4.93-5.33 0-1.18.42-2.14 1.11-2.9-.11-.27-.48-1.36.11-2.83 0 0 .9-.29 2.95 1.1a10.2 10.2 0 012.68-.36c.91 0 1.83.12 2.68.36 2.04-1.39 2.94-1.1 2.94-1.1.59 1.47.22 2.56.11 2.83.69.76 1.1 1.72 1.1 2.9 0 4.14-2.54 5.06-4.96 5.33.39.33.73.98.73 1.98 0 1.43-.01 2.59-.01 2.95 0 .29.2.63.75.52 4.28-1.44 7.36-5.48 7.36-10.25C23.14 5.36 18.27.5 12 .5z"/></svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-2">
+                <h6 class="text-uppercase fw-bold">Keçidlər</h6>
+                <ul class="list-unstyled small">
+                    <li><a class="text-muted text-decoration-none footer-link" href="#">Əsas səhifə</a></li>
+                    <li><a class="text-muted text-decoration-none footer-link" href="#">Lahiyələr</a></li>
+                    <li><a class="text-muted text-decoration-none footer-link" href="#">Haqqımda</a></li>
+                    <li><a class="text-muted text-decoration-none footer-link" href="#">Əlaqə</a></li>
+                </ul>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <h6 class="text-uppercase fw-bold">Əlaqə</h6>
+                <address class="text-muted small mb-2">Bakı, Azərbaycan</address>
+                <div class="small">
+                    <a class="text-muted text-decoration-none d-block mb-1" href="tel:+994501234567">Tel: +994 50 123 45 67</a>
+                    <a class="text-muted text-decoration-none d-block" href="mailto:hello@example.com">hello@example.com</a>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-3">
+                <h6 class="text-uppercase fw-bold">Xəbərlər</h6>
+                <p class="text-muted small">Yeniliklər və yeni layihələr haqqında qısa məlumat almaq üçün abunə olun.</p>
+                <form class="d-flex" onsubmit="event.preventDefault(); alert('Təşəkkürlər! Abunəlik qəbuldur.');">
+                    <input type="email" class="form-control form-control-sm me-2" placeholder="Email ünvanınız" aria-label="Email">
+                    <button class="btn btn-primary btn-sm" type="submit">ABONƏ OL</button>
+                </form>
+            </div>
+        </div>
+
+        <hr class="border-secondary my-4">
+
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-center small">
+            <div class="text-muted">&copy; <span id="year"></span> Kənan Ağayev. Bütün hüquqlar qorunur.</div>
+            <div>
+                <a class="text-muted text-decoration-none me-3" href="#">Qayda və Şərtlər</a>
+                <a class="text-muted text-decoration-none" href="#">Məxfilik siyasəti</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Üzən qısayollar: Yuxarı qalx + Əlaqə (footer-in üstündə yerləşdirilmiş) -->
+    <div class="floating-actions" role="region" aria-label="Qısayollar">
+        <button id="btnScrollTop" class="btn btn-primary rounded-circle shadow" aria-label="Yuxarı qalx" title="Yuxarı qalx" style="opacity:.35; pointer-events:none;">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+                <path fill-rule="evenodd" d="M8 3.293l4.646 4.647-.708.707L8 4.707 4.062 8.647l-.708-.707L8 3.293z"/>
+                <path fill-rule="evenodd" d="M8 2a.5.5 0 0 1 .5.5v10a.5.5 0 0 1-1 0v-10A.5.5 0 0 1 8 2z"/>
+            </svg>
+        </button>
+
+        <button id="btnContact" class="btn btn-outline-primary rounded-circle shadow" data-bs-toggle="modal" data-bs-target="#contactModal" aria-label="Bizə yaz" title="Bizə yaz" type="button">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+            <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v.217l-8 4.8-8-4.8V4z"/>
+            <path d="M0 6.383V12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6.383l-8 4.8-8-4.8z"/>
+            </svg>
+        </button>
+        <div class="label" aria-hidden="true">Bizə yaz</div>
+
+        <!-- Əlaqə modalı (səhifə yüklənərkən document.body-ə köçürüləcək ki, footer daxilində deyil, ekranın mərkəzində görünsün) -->
+        <div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalLabel" aria-hidden="true">
+          <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+              <div class="modal-header">
+            <h5 id="contactModalLabel" class="modal-title fw-bold">Bizə yazın</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Bağla"></button>
+              </div>
+              <form id="contactForm" class="needs-validation" novalidate>
+            <div class="modal-body">
+              <div class="mb-2">
+                <label for="contactEmail" class="form-label small">Email</label>
+                <input id="contactEmail" type="email" class="form-control form-control-sm" placeholder="example@domain.com" required>
+                <div class="invalid-feedback">Etibarlı email daxil edin.</div>
+              </div>
+              <div class="mb-2">
+                <label for="contactTitle" class="form-label small">Mövzu</label>
+                <input id="contactTitle" type="text" class="form-control form-control-sm" placeholder="Mövzunu yazın">
+              </div>
+              <div class="mb-2">
+                <label for="contactMessage" class="form-label small">Mesajınız</label>
+                <textarea id="contactMessage" class="form-control form-control-sm" rows="4" placeholder="Mesajınızı yazın" required></textarea>
+                <div class="invalid-feedback">Mesaj boş ola bilməz.</div>
+              </div>
+            </div>
+
+            <div class="modal-footer">
+              <button type="button" class="btn btn-danger btn-sm rounded-pill" data-bs-dismiss="modal">Bağla</button>
+              <button id="contactSend" type="submit" class="btn btn-primary btn-sm rounded-pill">Göndər</button>
+            </div>
+              </form>
+            </div>
+          </div>
+        </div>
+
+    
+    </div>
+  <!-- Üzən qısayollar sonu -->
+
+</footer>
+<!-- Footer End -->
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="js/script.js"></script>
+    <script src="js/aos.js"></script>
+    <script src="js/news.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/typed.js"></script>
+ <!-- Option 2: Separate Popper and Bootstrap JS -->
+    <!--
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" ></script>
+    -->    
+</body>
+</html>

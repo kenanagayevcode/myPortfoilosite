@@ -1,0 +1,152 @@
+body{
+     margin: 0;
+  min-height: 100vh;
+  position: relative;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+
+  /* Açıq moloko gradient (ağ-mavi tonlar) */
+  background: linear-gradient(135deg, #e6f4ff 0%, #f9fdff 50%, #d9f0ff 100%);
+  color: #222;
+}
+
+.logo-ticker {
+        overflow: hidden;
+        background: #f8f9fa;
+        border-radius: 12px;
+        padding: 18px 12px;
+        box-shadow: 0 6px 18px rgba(0,0,0,.05);
+    }
+
+    .ticker-track {
+        display: flex;
+        align-items: center;
+        gap: 2rem;
+        /* track contains two identical sequences; animate from -50% -> 0 to move right */
+        animation: moveRight linear infinite;
+        animation-duration: 32s; /* adjust speed */
+        will-change: transform;
+    }
+
+    .ticker-sequence {
+        display: flex;
+        gap: 2rem;
+        align-items: center;
+        flex: 0 0 auto;
+    }
+
+    .logo-item {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 96px;
+        flex: 0 0 auto;
+        text-align: center;
+        user-select: none;
+    }
+
+    .logo-badge {
+        width: 64px;
+        height: 64px;
+        border-radius: 50%;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        color: #fff;
+        font-weight: 700;
+        font-size: 18px;
+        transition: transform .25s ease;
+        box-shadow: 0 6px 14px rgba(0,0,0,.08);
+    }
+
+    .logo-label {
+        margin-top: 8px;
+        font-size: 12px;
+        color: #495057;
+        white-space: nowrap;
+    }
+
+    /* Hover: badge grows but animation continues */
+    .logo-item:hover .logo-badge {
+        transform: scale(1.25);
+    }
+
+    /* Keep the hovered item visually above neighbors */
+    .logo-item:hover {
+        z-index: 3;
+    }
+
+    /* Avoid pausing on hover */
+   
+        /* no change to animation-play-state => continues */
+
+
+    /* Example distinct colors */
+    .c-1 { background:#e03e2d; } /* Cola */
+    .c-2 { background:#0052cc; } /* Blue */
+    .c-3 { background:#0f9d58; }
+    .c-4 { background:#ff8c00; }
+    .c-5 { background:#171717; }
+    .c-6 { background:#00a8e1; }
+    .c-7 { background:#ff3b30; }
+    .c-8 { background:#ffde00; color:#111; }
+    .c-9 { background:#6f42c1; }
+    .c-10{ background:#0072c6; }
+    .c-11{ background:#00897b; }
+    .c-12{ background:#d32f2f; }
+    .c-13{ background:#2b7a78; }
+    .c-14{ background:#00b894; }
+    .c-15{ background:#1e90ff; }
+    .c-16{ background:#8e44ad; }
+    .c-17{ background:#2c3e50; }
+    .c-18{ background:#f39c12; color:#111; }
+    .c-19{ background:#e74c3c; }
+    .c-20{ background:#16a085; }
+
+    @keyframes moveRight {
+        from { transform: translateX(-50%); }
+        to   { transform: translateX(0); }
+    }
+
+    /* Make it responsive (smaller badges on small screens) */
+    @media (max-width: 576px) {
+        .logo-item { width: 72px; }
+        .logo-badge { width: 48px; height: 48px; font-size: 14px; }
+        .ticker-track { gap: 1rem; }
+    }
+
+
+    .footer-link:hover { color: #ffffff !important; }
+        .btn-outline-light svg { transition: transform .15s ease, color .15s ease; }
+        .btn-outline-light:hover svg { transform: translateY(-2px); color: #0d6efd; }
+
+         .floating-actions { position: fixed; right: 1rem; z-index: 1050; display: flex; flex-direction: column; align-items: center; gap: .5rem; transition: bottom .18s ease; }
+        .floating-actions .label { font-size:.75rem; color:var(--bs-body-color); margin-top:.15rem; }
+        .floating-actions button, .floating-actions a { width:48px; height:48px; display:flex; align-items:center; justify-content:center; }
+        @media (max-width:576px) {
+            .floating-actions { right: .6rem; }
+        }
+
+
+        /*typed.js styles*/
+     
+        .typewrap {
+        font-size: 1.2rem;
+        font-weight: 600;
+        color: #222;
+        text-shadow: 0 0 10px rgba(0,0,0,0.05);
+        padding: 15px 0;
+        }
+
+        .typed-cursor {
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-weight: 700;
+        color: #007bff; /* istəsən rəngi dəyiş */
+        animation: blink 0.8s infinite;
+        }
+
+        @keyframes blink {
+        0%, 50% { opacity: 1; }
+        51%, 100% { opacity: 0; }
+        }
+
+

@@ -1,0 +1,27 @@
+ /* Quick left-to-right red underline on nav links */
+    .navbar-nav .nav-link {
+        position: relative;
+        padding-bottom: 0.35rem; /* space for the underline */
+        transition: color .18s ease-in-out;
+    }
+    .navbar-nav .nav-link::after{
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        width: 100%;
+        height: 3px;
+        background: #dc3545; /* bootstrap danger / red */
+        transform: scaleX(0);
+        transform-origin: left;
+        transition: transform .18s ease-in-out;
+        border-radius: 2px;
+        will-change: transform;
+        pointer-events: none;
+    }
+    /* on hover / focus / active animate from left to right */
+    .navbar-nav .nav-link:hover::after,
+    .navbar-nav .nav-link:focus::after,
+    .navbar-nav .nav-link.active::after {
+        transform: scaleX(1);
+    }
